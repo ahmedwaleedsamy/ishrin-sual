@@ -1,0 +1,77 @@
+:root {
+    --ds-background-1: #ffffff;
+    --ds-background-2: #fdfcfb;
+    --ds-foreground-1: #4d3533;
+    --ds-foreground-2: rgb(77 53 51 / 0.7);
+    --ds-foreground-3: rgb(77 53 51 / 0.5);
+    --ds-foreground-4: rgb(77 53 51 / 0.2);
+    --ds-foreground-5: rgb(77 53 51 / 0.05);
+    --ds-hairline: rgb(77 53 51 / 0.1);
+    --ds-muted: #f6f2ef;
+    --ds-success: #73a89a;
+    --ds-success-wash: rgb(115 168 154 / 0.1);
+    --ds-danger: #ed313e;
+    --ds-ink: var(--ds-foreground-1);
+    --ds-ink-2: var(--ds-foreground-2);
+    --ds-ink-3: var(--ds-foreground-3);
+    --ds-ink-4: var(--ds-foreground-4);
+    --ds-teal: var(--ds-success);
+    --ds-red: var(--ds-danger);
+    --ds-red-border: var(--ds-danger);
+    --ds-primary: var(--ds-foreground-1);
+    --ds-on-primary: #fdfcfb;
+    --ds-mint: #c0e1dc;
+    --ds-page: var(--ds-background-2);
+    --ds-radius: 12px;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    background: #f4efec;
+    -webkit-text-size-adjust: 100%;
+}
+
+.files-ground {
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.files-card {
+    width: 100%;
+    max-width: 680px;
+    min-height: 100dvh;
+    box-sizing: border-box;
+    background: var(--ds-background-1);
+    padding: 20px 16px 28px;
+    display: block;
+}
+
+@media (min-width: 720px) {
+    .files-ground {
+        padding: 24px 0 40px;
+    }
+    .files-card {
+        min-height: 0;
+        border-radius: 18px;
+        box-shadow: 0 1px 2px rgb(77 53 51 / 0.05), 0 9px 24px rgb(77 53 51 / 0.08);
+        padding: 28px 24px 32px;
+    }
+}
+
+.files-closing {
+    margin: 18px 0 0;
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--ds-ink-3);
+    font-family: "Noto Sans Arabic", "SF Arabic", "Geeza Pro", "Segoe UI", Tahoma, system-ui, sans-serif;
+}
